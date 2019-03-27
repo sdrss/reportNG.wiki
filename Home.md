@@ -1,1 +1,13 @@
-Welcome to the reportNG wiki!
+ReportNG
+
+## Use Skip Execution mode as Fail Fast Mode
+   In your TestListener include onTestFailure : 
+    
+        public class TestListener extends TestListenerAdapter {
+	@Override
+	public void onTestFailure(ITestResult iTestResult) {
+		System.setProperty("org.uncommons.reportng.skip.execution", "true");
+	}
+        }
+
+ In this case the skip execution mode is enabled upon first test failure, so the rest of the testNG tests will be skipped. Works like Junits Fail Fast Mode.

@@ -1,6 +1,6 @@
 ReportNG
 
-## Use Skip Execution mode as Fail Fast Mode
+## Use Skip Execution mode as Fail Fast
    In your TestListener include onTestFailure : 
     
      public class TestListener extends TestListenerAdapter {
@@ -10,4 +10,4 @@ ReportNG
      }
      }
 
- In this case the skip execution mode is enabled upon first test failure, so the rest of the testNG tests will be skipped. Works like Junits Fail Fast Mode.
+ In this case the skip execution mode is enabled upon first test failure, so the rest of the testNG tests will be skipped upon first failure. Works like Fail Fast.

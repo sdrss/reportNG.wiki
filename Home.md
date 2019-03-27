@@ -10,4 +10,4 @@ ReportNG
      }
      }
 
- In this case the skip execution mode is enabled upon first test failure, so the rest of the testNG tests will be skipped upon first failure. Works like Fail Fast.
+ In this case the skip execution mode is enabled upon first test failure, so the rest of the testNG tests will be skipped upon first failure and not in a specific test.

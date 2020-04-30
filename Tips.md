@@ -1,5 +1,3 @@
-ReportNG
-
 ## Use Skip Execution mode as Fail Fast
    In your TestListener class upon TestFailure set system property "org.uncommons.reportng.skip.execution" true , like : 
     

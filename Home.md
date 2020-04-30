@@ -22,3 +22,24 @@ ReportNG
     System.setProperty(HTMLReporter.EXTERNAL_LINKS, "{\"External Link to a local file\":\"../TestFile.log\"}");
 
    System property "HTMLReporter.EXTERNAL_LINKS" stores 'key:value' pairs of external Links. Key is used as text for link url and the value as the absolute/relative file url.
+
+
+
+## Use reportNG's title as description into Jenkin's job run
+   Available after reportNG v2.4.7 the reportNG's title , configured via system.property org.uncommons.reportng.title,
+   can be used as input into Jenkin's run description. There is a new file ' ${testNG_Output_Path}\title\reportNG.title ' that can now be used with the following jenkins groovy function to auto-update the jenkins run description with the reportNG title : 
+
+
+    def setDescription() {
+ 	echo "\u2756 Set Description"
+ 	try{
+		def description = readFile('myReportPath\title\reportNG.title').trim()
+		currentBuild.description = "${description}"
+	} catch (caughtError) {
+                //Do nothing
+	}
+    }
+    return this
+    
+
+

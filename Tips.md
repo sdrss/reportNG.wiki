@@ -23,9 +23,9 @@
 
 
 
-## Use reportNG's title as description into Jenkin's job run
-   Available after reportNG v2.4.7 the reportNG's title , configured via system.property org.uncommons.reportng.title,
-   can be used as input into Jenkin's run description. There is a new file ' ${testNG_Output_Path}\title\reportNG.title ' that can now be used with the following jenkins groovy function to auto-update the jenkins run description with the reportNG title : 
+## Use reportNG title as description into current Jenkins job execution
+   Available after reportNG v2.4.7 the reportNG title , configured via system.property org.uncommons.reportng.title,
+   can be used as input into Jenkin's description. There is a new file ' ${testNG_Output_Path}\title\reportNG.title ' that can now be used with the following jenkins groovy function to auto-update the current jenkins build description with the reportNG title : 
 
 
     def setDescription() {
